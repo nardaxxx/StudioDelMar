@@ -4,12 +4,12 @@ Sito vetrina per StudioDelMar: contabilità, tasse, scadenze e proroghe per bar,
 
 ## Dominio
 
-Il dominio pubblico previsto è `https://www.studiodelmar.sito/`. Il file `CNAME` configura GitHub Pages per questo dominio.
+Il dominio pubblico previsto è `https://www.studiodelmar.site/`. Il file `CNAME` configura GitHub Pages per questo dominio.
 
 Nel provider del dominio impostare:
 
 - record `CNAME` per `www` verso `nardaxxx.github.io`;
-- eventuale inoltro del dominio senza `www` verso `https://www.studiodelmar.sito/`.
+- eventuale inoltro del dominio senza `www` verso `https://www.studiodelmar.site/`.
 
 Dopo la propagazione DNS, in **Settings → Pages** verificare il dominio e attivare **Enforce HTTPS**.
 
