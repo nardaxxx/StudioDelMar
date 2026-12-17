@@ -138,6 +138,10 @@ h1 { font-size: clamp(3rem, 5.4vw, 5rem); }
 .contact-meta { font-size: .78rem; }
 .footer-top p { font-size: .85rem; }
 .footer-back, .footer-bottom { font-size: .75rem; }
+.panel-kicker { font-size: .875rem; }
+.hero-panel h2 { font-size: 2.3rem; }
+.hero-panel li { font-size: 1rem; }
+.panel-footnote { font-size: .9rem; }
 
 @media (max-width: 620px) {
   h1 { font-size: clamp(2.8rem, 12vw, 3.7rem); }
