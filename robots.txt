@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nardaxxx.github.io/StudioDelMar/sitemap.xml
