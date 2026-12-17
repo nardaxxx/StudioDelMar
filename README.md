@@ -1,6 +1,6 @@
 # StudioDelMar
 
-Sito vetrina per StudioDelMar, contabilità e supporto amministrativo a Bellinzona e in Canton Ticino.
+Sito vetrina per StudioDelMar: contabilità, tasse, scadenze e proroghe per bar, ristoranti, studi e società a Bellinzona e in Canton Ticino.
 
 ## Prima della pubblicazione
 
