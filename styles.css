@@ -169,6 +169,8 @@ small { font-size: 16px; }
 .service-note { color: rgba(247, 246, 241, .85); font-size: 18px; font-weight: 500; }
 .price-note { color: var(--ink); font-size: 18px; line-height: 1.5; }
 .contact-email { font-size: 20px; font-weight: 600; }
+.contact-direct { margin: 28px 0 0; color: var(--cream) !important; font-size: 16px !important; line-height: 1.6; }
+.contact-direct .contact-email { display: inline-block; margin-top: 5px; }
 .contact-form select { display: block; width: 100%; margin-bottom: 25px; padding: 10px 0; color: var(--cream); background: transparent; border: 0; border-bottom: 1px solid rgba(247, 246, 241, .32); outline: 0; font: inherit; }
 .contact-form select:focus { border-color: var(--accent); }
 .contact-form option { color: var(--ink); background: var(--cream); }
