@@ -80,3 +80,5 @@ h1 em, h2 em { color: var(--accent); font-family: var(--serif); font-weight: 500
 
 .service-audience { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 33px; padding-top: 20px; border-top: 1px solid rgba(247, 246, 241, .12); }
 .service-audience span { padding: 8px 11px; color: rgba(247, 246, 241, .72); border: 1px solid rgba(247, 246, 241, .2); border-radius: 50px; font: .62rem var(--mono); letter-spacing: .04em; text-transform: uppercase; }
+.contact-email { color: var(--cream); letter-spacing: .02em; text-transform: none; }
+.contact-email:hover { color: var(--accent); }
