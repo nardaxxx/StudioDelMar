@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#17383e">
-  <meta name="description" content="StudioDelMar offre servizi di contabilità, tasse, scadenze e proroghe per bar, ristoranti, studi e società a Bellinzona e in Canton Ticino.">
+  <meta name="description" content="StudioDelMar, con base a Bellinzona, offre contabilità, tasse, scadenze, proroghe e recupero arretrati per attività e società in Canton Ticino.">
   <meta name="author" content="StudioDelMar">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.studiodelmar.sito/">
@@ -12,11 +12,11 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="StudioDelMar">
   <meta property="og:title" content="StudioDelMar | Contabilità, tasse e scadenze a Bellinzona">
-  <meta property="og:description" content="Contabilità, tasse, scadenze e proroghe per bar, ristoranti, studi e società in Canton Ticino.">
+  <meta property="og:description" content="Contabilità, tasse, scadenze e recupero arretrati con base a Bellinzona, per attività e società in Canton Ticino.">
   <meta property="og:url" content="https://www.studiodelmar.sito/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="StudioDelMar | Contabilità, tasse e scadenze a Bellinzona">
-  <meta name="twitter:description" content="Contabilità, tasse, scadenze e proroghe per bar, ristoranti, studi e società in Canton Ticino.">
+  <meta name="twitter:description" content="Contabilità, tasse, scadenze e recupero arretrati con base a Bellinzona, per attività e società in Canton Ticino.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
@@ -25,7 +25,7 @@
     "@type": "ProfessionalService",
     "@id": "https://www.studiodelmar.sito/#studio",
     "name": "StudioDelMar",
-    "description": "Servizi di contabilità, tasse, scadenze e proroghe per bar, ristoranti, studi e società.",
+    "description": "Servizi di contabilità, tasse, scadenze, proroghe e recupero arretrati con base a Bellinzona.",
     "url": "https://www.studiodelmar.sito/",
     "email": "valemar_gil@yahoo.com",
     "serviceType": ["Contabilità", "Tasse e scadenze", "Proroghe", "Recupero contabilità arretrata"],
@@ -154,8 +154,8 @@
       <div class="container contact-grid">
         <div>
           <p class="section-label label-accent">03 / Contatti</p>
-          <h2>Richiedi un<br><em>preventivo.</em></h2>
-          <p>Scrivi cosa ti serve e ti ricontatteremo.</p>
+          <h2>Fissa un<br><em>appuntamento.</em></h2>
+          <p>Indica di cosa hai bisogno e quando preferisci essere richiamato/a.</p>
           <div class="contact-meta"><span>StudioDelMar</span><span>Bellinzona · Canton Ticino</span><a class="contact-email" href="mailto:valemar_gil@yahoo.com">valemar_gil@yahoo.com</a></div>
         </div>
         <form class="contact-form" id="contact-form" data-recipient="valemar_gil@yahoo.com">
@@ -163,9 +163,28 @@
           <input id="name" name="name" type="text" autocomplete="name" required>
           <label for="email">Email</label>
           <input id="email" name="email" type="email" autocomplete="email" required>
-          <label for="message">Come possiamo aiutarti?</label>
+          <label for="phone">Telefono o numero per SMS</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel">
+          <label for="service">Di cosa hai bisogno?</label>
+          <select id="service" name="service" required>
+            <option value="">Scegli un servizio</option>
+            <option>Contabilità ordinaria</option>
+            <option>Tasse, scadenze o proroghe</option>
+            <option>Recupero contabilità arretrata</option>
+            <option>Altro</option>
+          </select>
+          <label for="contact-preference">Come preferisci essere ricontattato/a?</label>
+          <select id="contact-preference" name="contact-preference" required>
+            <option value="">Scegli una modalità</option>
+            <option>Telefono</option>
+            <option>SMS</option>
+            <option>Email</option>
+          </select>
+          <label for="availability">Giorno o orario preferito</label>
+          <input id="availability" name="availability" type="text" placeholder="Es. pomeriggio, dopo le 17">
+          <label for="message">Spiega brevemente la situazione</label>
           <textarea id="message" name="message" rows="4" required></textarea>
-          <button class="button button-accent" type="submit">Invia richiesta <span aria-hidden="true">↗</span></button>
+          <button class="button button-accent" type="submit">Richiedi appuntamento <span aria-hidden="true">↗</span></button>
           <p class="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -206,8 +225,8 @@
         return;
       }
       const data = new FormData(contactForm);
-      const subject = encodeURIComponent('Richiesta di colloquio · StudioDelMar');
-      const body = encodeURIComponent(`Nome: ${data.get('name')}\nEmail: ${data.get('email')}\n\n${data.get('message')}`);
+      const subject = encodeURIComponent('Richiesta appuntamento · StudioDelMar');
+      const body = encodeURIComponent(`Nome: ${data.get('name')}\nEmail: ${data.get('email')}\nTelefono/SMS: ${data.get('phone') || 'Non indicato'}\nServizio: ${data.get('service')}\nRicontatto preferito: ${data.get('contact-preference')}\nDisponibilità: ${data.get('availability') || 'Non indicata'}\n\n${data.get('message')}`);
       window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
     });
   </script>
