@@ -90,11 +90,9 @@ h1 em, h2 em { color: var(--accent); font-family: var(--serif); font-weight: 500
 .panel-kicker { margin: 0 0 42px; color: var(--muted); font: .65rem var(--mono); letter-spacing: .1em; text-transform: uppercase; }
 .hero-panel h2 { margin: 0 0 28px; font: 2.2rem/1.05 var(--serif); font-weight: 500; letter-spacing: -.04em; }
 .hero-panel ul { margin: 0; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); list-style: none; }
-.hero-panel li { padding: 8px 0; font-size: .86rem; }
-.hero-panel li::before { margin-right: 10px; color: var(--accent); content: '—'; }
-.panel-price { display: flex; align-items: baseline; gap: 8px; margin-top: 26px; }
-.panel-price span, .panel-price small { color: var(--muted); font-size: .72rem; }
-.panel-price strong { font: 2.2rem var(--serif); font-weight: 500; }
+.hero-panel li { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; font-size: .82rem; }
+.hero-panel li strong { font-weight: 600; white-space: nowrap; }
+.panel-footnote { margin: 22px 0 0; color: var(--muted); font-size: .72rem; line-height: 1.5; }
 .prices-section { background: var(--paper); }
 .price-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
 .price-card { min-height: 205px; padding: 24px 21px; border: 1px solid var(--line); background: #fff; }
@@ -111,4 +109,37 @@ h1 em, h2 em { color: var(--accent); font-family: var(--serif); font-weight: 500
 @media (max-width: 620px) {
   .hero-panel { padding: 27px; box-shadow: 7px 7px 0 var(--accent); }
   .price-grid { grid-template-columns: 1fr; }
+}
+
+/* Tipografia più uniforme e leggibile. */
+body { font-size: 17px; line-height: 1.6; }
+.site-nav { font-size: .95rem; }
+.eyebrow, .section-label { font-size: .78rem; letter-spacing: .06em; }
+h1 { font-size: clamp(3rem, 5.4vw, 5rem); }
+.hero-intro { font-size: 1.08rem; line-height: 1.55; }
+.button, .text-link { font-size: .92rem; }
+.hero-notes { font-size: .76rem; }
+.section-heading h2, .contact-section h2 { font-size: clamp(2.6rem, 4.5vw, 4rem); }
+.section-heading > p { font-size: 1rem; line-height: 1.55; }
+.service-number { font-size: .76rem; }
+.service-card h3 { font-size: 1.65rem; }
+.service-card p { font-size: .98rem; line-height: 1.55; }
+.service-card a { font-size: .9rem; }
+.service-note, .price-note { font-size: .88rem; }
+.service-audience span { font-size: .72rem; }
+.hero-panel h2 { font-size: 2rem; }
+.panel-kicker, .price-card > span { font-size: .74rem; letter-spacing: .05em; }
+.hero-panel li { font-size: .95rem; }
+.panel-footnote { font-size: .86rem; }
+.price-card strong { font-size: 1.9rem; }
+.price-card p { font-size: .9rem; line-height: 1.5; }
+.contact-section > .container > div > p:not(.section-label) { font-size: 1rem; }
+.contact-form label { font-size: .9rem; }
+.contact-meta { font-size: .78rem; }
+.footer-top p { font-size: .85rem; }
+.footer-back, .footer-bottom { font-size: .75rem; }
+
+@media (max-width: 620px) {
+  h1 { font-size: clamp(2.8rem, 12vw, 3.7rem); }
+  .section-heading h2, .contact-section h2 { font-size: 2.8rem; }
 }
