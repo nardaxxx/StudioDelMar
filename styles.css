@@ -167,6 +167,8 @@ h1 { font-size: clamp(3rem, 5.4vw, 5rem); }
 .footer-bottom,
 small { font-size: 16px; }
 .service-note { color: rgba(247, 246, 241, .85); font-size: 18px; font-weight: 500; }
+.price-note { color: var(--ink); font-size: 18px; line-height: 1.5; }
+.contact-email { font-size: 20px; font-weight: 600; }
 
 @media (max-width: 620px) {
   h1 { font-size: clamp(2.8rem, 12vw, 3.7rem); }
