@@ -143,6 +143,30 @@ h1 { font-size: clamp(3rem, 5.4vw, 5rem); }
 .hero-panel li { font-size: 1rem; }
 .panel-footnote { font-size: .9rem; }
 
+/* Minimo 14px per ogni testo visibile. */
+.site-nav,
+.eyebrow,
+.section-label,
+.button,
+.text-link,
+.hero-notes,
+.service-number,
+.service-card a,
+.service-note,
+.service-audience span,
+.panel-kicker,
+.panel-footnote,
+.price-card > span,
+.price-card strong small,
+.price-note,
+.contact-meta,
+.contact-form label,
+.form-status,
+.footer-top p,
+.footer-back,
+.footer-bottom,
+small { font-size: 14px; }
+
 @media (max-width: 620px) {
   h1 { font-size: clamp(2.8rem, 12vw, 3.7rem); }
   .section-heading h2, .contact-section h2 { font-size: 2.8rem; }
