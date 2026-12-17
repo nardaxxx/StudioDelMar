@@ -166,6 +166,7 @@ h1 { font-size: clamp(3rem, 5.4vw, 5rem); }
 .footer-back,
 .footer-bottom,
 small { font-size: 16px; }
+.service-note { color: rgba(247, 246, 241, .85); font-size: 18px; font-weight: 500; }
 
 @media (max-width: 620px) {
   h1 { font-size: clamp(2.8rem, 12vw, 3.7rem); }
