@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#17383e">
-  <meta name="description" content="StudioDelMar, con base a Bellinzona, offre supporto per tasse, scadenze e proroghe fiscali a cittadini, attività e società in Canton Ticino.">
+  <meta name="description" content="StudioDelMar, con base a Bellinzona, offre supporto per tasse, scadenze e proroghe fiscali a cittadini, attività e società in Canton Ticino e, a distanza, in Italia.">
   <meta name="author" content="StudioDelMar">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.studiodelmar.site/">
@@ -12,11 +12,11 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="StudioDelMar">
   <meta property="og:title" content="StudioDelMar | Contabilità, tasse e scadenze a Bellinzona">
-  <meta property="og:description" content="Supporto per tasse, scadenze, proroghe fiscali e contabilità con base a Bellinzona, per cittadini, attività e società in Canton Ticino.">
+  <meta property="og:description" content="Supporto per tasse, scadenze, proroghe fiscali e contabilità con base a Bellinzona, per cittadini, attività e società in Canton Ticino e, a distanza, in Italia.">
   <meta property="og:url" content="https://www.studiodelmar.site/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="StudioDelMar | Contabilità, tasse e scadenze a Bellinzona">
-  <meta name="twitter:description" content="Supporto per tasse, scadenze, proroghe fiscali e contabilità con base a Bellinzona, per cittadini, attività e società in Canton Ticino.">
+  <meta name="twitter:description" content="Supporto per tasse, scadenze, proroghe fiscali e contabilità con base a Bellinzona, per cittadini, attività e società in Canton Ticino e, a distanza, in Italia.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
@@ -25,13 +25,14 @@
     "@type": "ProfessionalService",
     "@id": "https://www.studiodelmar.site/#studio",
     "name": "StudioDelMar",
-    "description": "Supporto per tasse, scadenze, proroghe fiscali e contabilità con base a Bellinzona.",
+    "description": "Supporto per tasse, scadenze, proroghe fiscali e contabilità con base a Bellinzona e, a distanza, per clienti in Italia.",
     "url": "https://www.studiodelmar.site/",
     "telephone": "+41315268082",
     "serviceType": ["Contabilità", "Tasse e scadenze", "Proroghe", "Recupero contabilità arretrata"],
     "areaServed": [
       {"@type": "City", "name": "Bellinzona"},
-      {"@type": "AdministrativeArea", "name": "Canton Ticino"}
+      {"@type": "AdministrativeArea", "name": "Canton Ticino"},
+      {"@type": "Country", "name": "Italia"}
     ],
     "address": {
       "@type": "PostalAddress",
@@ -69,13 +70,13 @@
         <div class="hero-copy">
           <p class="eyebrow"><span class="eyebrow-dot"></span> Contabile cantonale · Bellinzona</p>
           <h1>Contabilità e scadenze,<br><em>senza complicazioni.</em></h1>
-          <p class="hero-intro">Tasse, scadenze e contabilità per cittadini, attività, professionisti e società. Anche per chi è in difficoltà o è rimasto indietro.</p>
+          <p class="hero-intro">Tasse, scadenze e contabilità per cittadini, attività, professionisti e società in Canton Ticino. Supporto anche a distanza per clienti in Italia.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#contatti">Richiedi un preventivo <span aria-hidden="true">↗</span></a>
             <a class="text-link" href="#prezzi">Vedi i prezzi <span aria-hidden="true">↓</span></a>
           </div>
           <div class="hero-notes" aria-label="Aree di attività">
-            <span>Bellinzona</span><span class="note-separator"></span><span>Canton Ticino</span><span class="note-separator"></span><span>Su appuntamento</span>
+            <span>Bellinzona</span><span class="note-separator"></span><span>Canton Ticino</span><span class="note-separator"></span><span>Italia a distanza</span><span class="note-separator"></span><span>Su appuntamento</span>
           </div>
         </div>
         <div class="hero-panel">
@@ -156,38 +157,16 @@
           <p class="section-label label-accent">03 / Contatti</p>
           <h2>Fissa un<br><em>appuntamento.</em></h2>
           <p>Indica di cosa hai bisogno e quando preferisci essere richiamato/a.</p>
-          <p class="contact-direct">Compila il modulo per una richiesta.<br><a class="contact-phone" href="tel:+41315268082">031 526 80 82</a></p>
+          <p class="contact-direct">Per una richiesta:<br><a class="contact-email" id="direct-email" href="#" data-user="valemar_gil" data-host="yahoo.com">valemar_gil [at] yahoo [dot] com</a><br><a class="contact-phone" href="tel:+41315268082">031 526 80 82</a></p>
           <div class="contact-meta"><span>StudioDelMar</span><span>Bellinzona · Canton Ticino</span></div>
         </div>
-        <form class="contact-form" id="contact-form" data-recipient="valemar_gil@yahoo.com">
-          <label for="name">Nome e cognome</label>
-          <input id="name" name="name" type="text" autocomplete="name" required>
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" autocomplete="email" required>
-          <label for="phone">Telefono o numero per SMS</label>
-          <input id="phone" name="phone" type="tel" autocomplete="tel">
-          <label for="service">Di cosa hai bisogno?</label>
-          <select id="service" name="service" required>
-            <option value="">Scegli un servizio</option>
-            <option>Contabilità ordinaria</option>
-            <option>Tasse, scadenze o proroghe</option>
-            <option>Recupero contabilità arretrata</option>
-            <option>Altro</option>
-          </select>
-          <label for="contact-preference">Come preferisci essere ricontattato/a?</label>
-          <select id="contact-preference" name="contact-preference" required>
-            <option value="">Scegli una modalità</option>
-            <option>Telefono</option>
-            <option>SMS</option>
-            <option>Email</option>
-          </select>
-          <label for="availability">Giorno o orario preferito</label>
-          <input id="availability" name="availability" type="text" placeholder="Es. pomeriggio, dopo le 17">
-          <label for="message">Spiega brevemente la situazione</label>
-          <textarea id="message" name="message" rows="4" required></textarea>
-          <button class="button button-accent" type="submit">Richiedi appuntamento <span aria-hidden="true">↗</span></button>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </form>
+        <div class="contact-form contact-direct-options">
+          <p class="section-label">Contatto diretto</p>
+          <h3>Scrivi o chiama.</h3>
+          <p>Indica brevemente di cosa hai bisogno e, se vuoi, il momento migliore per ricontattarti.</p>
+          <p><a class="contact-email" href="#" data-user="valemar_gil" data-host="yahoo.com">valemar_gil [at] yahoo [dot] com</a></p>
+          <p><a class="contact-phone" href="tel:+41315268082">031 526 80 82</a></p>
+        </div>
       </div>
     </section>
   </main>
@@ -195,7 +174,7 @@
   <footer class="site-footer">
     <div class="container footer-top">
       <a class="brand footer-brand" href="#top"><span class="brand-symbol" aria-hidden="true"><span></span><span></span><span></span></span><span class="brand-name">Studio<span>DelMar</span></span></a>
-      <p>Contabilità, tasse e scadenze.<br>Bellinzona, Canton Ticino.<br><a href="tel:+41315268082">031 526 80 82</a></p>
+      <p>Contabilità, tasse e scadenze.<br>Bellinzona, Canton Ticino · Italia a distanza.<br><a href="tel:+41315268082">031 526 80 82</a></p>
       <a class="footer-back" href="#top">Torna su <span aria-hidden="true">↑</span></a>
     </div>
     <div class="container footer-bottom"><span>© <span id="year">2026</span> StudioDelMar</span><span><a href="#contatti">Contatti</a></span></div>
@@ -216,20 +195,12 @@
 
     document.querySelector('#year').textContent = new Date().getFullYear();
 
-    const contactForm = document.querySelector('#contact-form');
-    contactForm.addEventListener('submit', event => {
+    const directEmail = document.querySelector('#direct-email');
+    const recipient = `${directEmail.dataset.user}@${directEmail.dataset.host}`;
+    document.querySelectorAll('.contact-email').forEach(emailLink => emailLink.addEventListener('click', event => {
       event.preventDefault();
-      const recipient = contactForm.dataset.recipient;
-      const status = contactForm.querySelector('.form-status');
-      if (!recipient || recipient === 'INSERIRE_EMAIL') {
-        status.textContent = 'Il modulo sarà attivato dopo l’inserimento dell’indirizzo email dello studio.';
-        return;
-      }
-      const data = new FormData(contactForm);
-      const subject = encodeURIComponent('Richiesta appuntamento · StudioDelMar');
-      const body = encodeURIComponent(`Nome: ${data.get('name')}\nEmail: ${data.get('email')}\nTelefono/SMS: ${data.get('phone') || 'Non indicato'}\nServizio: ${data.get('service')}\nRicontatto preferito: ${data.get('contact-preference')}\nDisponibilità: ${data.get('availability') || 'Non indicata'}\n\n${data.get('message')}`);
-      window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
-    });
+      window.location.href = `mailto:${recipient}`;
+    }));
   </script>
 </body>
 </html>
