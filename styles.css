@@ -83,6 +83,44 @@ h1 em, h2 em { color: var(--accent); font-family: var(--serif); font-weight: 500
 .contact-email { color: var(--cream); letter-spacing: .02em; text-transform: none; }
 .contact-email:hover { color: var(--accent); }
 
+/* Pagina locale: Contabilità a Bellinzona. */
+.service-page-hero { padding: 160px 0 105px; background: var(--cream); }
+.service-page-hero-grid { display: grid; grid-template-columns: 58% 42%; align-items: center; gap: 54px; }
+.service-page-hero h1 { margin-bottom: 27px; }
+.service-page-aside { max-width: 405px; margin-left: auto; padding: 36px; background: var(--paper); border: 1px solid var(--line); box-shadow: 10px 10px 0 var(--accent); }
+.service-page-aside h2 { margin: 0 0 22px; font: 2.25rem/1.05 var(--serif); font-weight: 500; letter-spacing: -.04em; }
+.service-page-aside > p:not(.panel-kicker) { color: var(--muted); font-size: .98rem; }
+.dark-link { display: inline-flex; gap: 13px; color: var(--ink); border-bottom: 1px solid var(--ink); font-weight: 600; }
+.dark-link span { color: var(--accent); }
+.service-page-content { display: grid; grid-template-columns: 36% 64%; gap: 70px; }
+.service-page-heading h2 { margin: 23px 0 0; font-size: clamp(2.7rem, 5vw, 4.6rem); }
+.service-page-content .large-copy + .large-copy { margin-top: 22px; }
+.service-page-details { background: var(--ink-deep); }
+.service-page-list { border-top: 1px solid rgba(247, 246, 241, .2); }
+.service-page-list article { display: grid; grid-template-columns: 10% 1fr; gap: 20px; padding: 27px 0; border-bottom: 1px solid rgba(247, 246, 241, .2); }
+.service-page-list article > span { color: var(--accent); font: .78rem var(--mono); }
+.service-page-list h3 { margin: 0 0 8px; font: 1.65rem var(--serif); font-weight: 500; }
+.service-page-list p { max-width: 570px; margin: 0; color: rgba(247, 246, 241, .68); font-size: 1rem; }
+.service-page-contact { padding-top: 100px; }
+.service-page-contact-card { align-self: start; padding: 35px; border: 1px solid rgba(247, 246, 241, .2); }
+.service-page-contact-card h3 { margin: 22px 0; color: var(--cream); font: 2rem var(--serif); font-weight: 500; }
+.service-page-contact-card ul { margin: 0 0 29px; padding-left: 20px; color: rgba(247, 246, 241, .72); }
+.service-page-contact-card li + li { margin-top: 9px; }
+.service-page-contact-card .button { color: var(--ink); }
+
+@media (max-width: 900px) {
+  .service-page-hero-grid, .service-page-content { grid-template-columns: 1fr; gap: 40px; }
+  .service-page-aside { margin-left: 0; }
+}
+@media (max-width: 620px) {
+  .service-page-hero { padding-top: 116px; }
+  .service-page-aside { padding: 27px; box-shadow: 7px 7px 0 var(--accent); }
+  .service-page-heading h2 { font-size: 3rem; }
+  .service-page-list article { grid-template-columns: 14% 1fr; }
+  .service-page-contact { padding-top: 90px; }
+  .service-page-contact-card { padding: 27px; }
+}
+
 /* Layout semplice: informazioni essenziali subito visibili. */
 .hero { min-height: 650px; }
 .hero::before, .hero::after, .hero-line { display: none; }
