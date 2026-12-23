@@ -107,10 +107,25 @@ h1 em, h2 em { color: var(--accent); font-family: var(--serif); font-weight: 500
 .service-page-contact-card ul { margin: 0 0 29px; padding-left: 20px; color: rgba(247, 246, 241, .72); }
 .service-page-contact-card li + li { margin-top: 9px; }
 .service-page-contact-card .button { color: var(--ink); }
+.fiscal-updates-section { background: var(--sand); }
+.fiscal-news-card { display: grid; grid-template-columns: 20% 1fr; gap: 45px; padding: 32px; background: var(--paper); border: 1px solid var(--line); border-left: 5px solid var(--accent); }
+.fiscal-news-date { color: var(--muted); font: .84rem var(--mono); }
+.fiscal-news-card h3 { max-width: 680px; margin: 15px 0; font: 2rem/1.1 var(--serif); font-weight: 500; }
+.fiscal-news-card p:not(.section-label) { max-width: 680px; margin-bottom: 22px; color: var(--muted); }
+.fiscal-resource-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; margin-top: 72px; }
+.fiscal-links { margin: 19px 0 0; padding: 0; border-top: 1px solid var(--line); list-style: none; }
+.fiscal-links li { border-bottom: 1px solid var(--line); }
+.fiscal-links a { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 17px 0; font-size: 1rem; }
+.fiscal-links a span:last-child { flex: 0 0 auto; color: var(--accent); font-size: 1.1rem; }
+.fiscal-links a:hover span:first-child { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+.fiscal-subscribe { max-width: 760px; margin: 55px 0 0; color: var(--muted); font-size: .94rem; }
+.fiscal-subscribe a { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
 
 @media (max-width: 900px) {
   .service-page-hero-grid, .service-page-content { grid-template-columns: 1fr; gap: 40px; }
   .service-page-aside { margin-left: 0; }
+  .fiscal-news-card { grid-template-columns: 1fr; gap: 15px; }
+  .fiscal-resource-grid { gap: 40px; }
 }
 @media (max-width: 620px) {
   .service-page-hero { padding-top: 116px; }
@@ -119,6 +134,9 @@ h1 em, h2 em { color: var(--accent); font-family: var(--serif); font-weight: 500
   .service-page-list article { grid-template-columns: 14% 1fr; }
   .service-page-contact { padding-top: 90px; }
   .service-page-contact-card { padding: 27px; }
+  .fiscal-news-card { padding: 25px 21px; }
+  .fiscal-news-card h3 { font-size: 1.7rem; }
+  .fiscal-resource-grid { grid-template-columns: 1fr; gap: 50px; margin-top: 55px; }
 }
 
 /* Layout semplice: informazioni essenziali subito visibili. */
